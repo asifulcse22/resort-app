@@ -1,0 +1,15 @@
+name = "resort-app"
+main = "client/functions/worker.ts"
+compatibility_date = "2025-05-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "client/dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+# Set these in Cloudflare Dashboard -> resort-app -> Settings -> Variables and secrets:
+# 1. DATABASE_URL   = Neon PostgreSQL connection string
+# 2. JWT_SECRET     = Strong random secret
+# 3. GEMINI_API_KEY = Optional Gemini API key
