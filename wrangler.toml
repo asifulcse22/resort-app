@@ -8,3 +8,9 @@ directory = "client/dist"
 binding = "ASSETS"
 not_found_handling = "single-page-application"
 run_worker_first = ["/api/*"]
+
+[vars]
+# শুধু ভেরিয়েবলের নামগুলো এখানে লিখে দিন (আসল সিক্রেট পাসওয়ার্ড এখানে লিখতে হবে না, এগুলো ক্লাউডফ্লেয়ার ড্যাশবোর্ড থেকে রিড করবে)
+CLIENT_URL = ""
+DATABASE_URL= ""
+JWT_SECRET= ""
