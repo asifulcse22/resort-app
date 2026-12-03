@@ -1,0 +1,10 @@
+{
+  "appId": "com.resort360.sundarbans",
+  "appName": "Resort360",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}

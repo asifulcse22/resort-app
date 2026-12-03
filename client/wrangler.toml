@@ -1,0 +1,10 @@
+# Cloudflare Pages Full-Stack Configuration (Frontend + Backend Pages Functions)
+name = "resort360"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-05-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Set these secrets in Cloudflare Pages Dashboard -> Settings -> Environment Variables:
+# 1. DATABASE_URL   = "postgresql://..." (Your Neon PostgreSQL connection string)
+# 2. JWT_SECRET     = "..." (Strong random secret string)
+# 3. GEMINI_API_KEY = "..." (Optional - for Gemini AI Phase 6)

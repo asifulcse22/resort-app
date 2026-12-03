@@ -1,0 +1,45 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  font-family: "Inter", "Hind Siliguri", sans-serif;
+  color: #25372d;
+  background: #f5f7f1;
+
+  --mangrove: #174d35;
+  --forest: #236b45;
+  --leaf: #6d9b50;
+  --river: #367c78;
+  --sand: #e9dfc8;
+  --mist: #f5f7f1;
+  --wood: #8b6848;
+  --gold: #c99a45;
+  --border: #e1e9df;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--mist);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

@@ -1,0 +1,17 @@
+{
+  "short_name": "Resort360",
+  "name": "Resort360 — Sundarbans Resort Management",
+  "description": "Smart resort management for Sundarbans luxury hospitality",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#005536",
+  "theme_color": "#005536",
+  "display": "standalone",
+  "orientation": "portrait"
+}
